@@ -1,0 +1,7 @@
+.container{
+    font-size: large;
+}
+
+.container .item{
+    margin: 5vh 0;
+}

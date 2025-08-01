@@ -1,0 +1,23 @@
+div.info h1{
+    text-align: center;
+}
+
+div.info ul{
+    margin-top: 3vh;
+    margin-bottom: 5vh;
+}
+
+div.info ul li{
+    padding: 2vh 0;
+    font-size: large;
+    text-align: center;
+}
+
+iframe{
+    float: c;
+}
+
+.youtube{
+    display: flex;
+    justify-content: center;
+}

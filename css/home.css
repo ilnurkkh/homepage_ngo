@@ -1,0 +1,22 @@
+p.item{
+    margin: 3vh 0;
+}
+
+.item img{
+    width: 50%;
+    display: block;
+    margin: 5vh auto;
+}
+
+.bold{
+    font-weight: bold;
+}
+
+.italic{
+    font-style: italic;
+}
+
+ol li{
+    font-size: x-large;
+    margin: 5vh 0;
+}
